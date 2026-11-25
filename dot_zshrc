@@ -1,5 +1,10 @@
 export PATH="$HOME/.local/bin:$PATH"
 
+## T3 Code に利用状況のデータ (テレメトリ) を送らせない
+## デスクトップ版は起動時に zsh -ilc でこの値を読み、サーバーに渡す
+## DO_NOT_TRACK=1 は製品イベントと Axiom への relay trace の両方を止め、T3CODE_TELEMETRY_ENABLED=true より優先される
+export DO_NOT_TRACK=1
+
 ## history
 HISTFILE=$HOME/.zsh_history
 HISTSIZE=100000
