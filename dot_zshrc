@@ -30,10 +30,13 @@ eval "$(mise activate zsh)"
 source ~/.orbstack/shell/init.zsh 2>/dev/null || :
 
 ## aliases
-alias ls="eza --icons"
-alias la="eza --icons -a --git -g -h --oneline"
-alias ll="eza --icons -l --git -h"
-alias lla="eza --icons -la --git -h"
+## Claude Code のシェル (CLAUDECODE=1) では定義しない。eza の出力とオプションが ls と違い、エージェントが読み違えるため
+if [[ -z ${CLAUDECODE:-} ]]; then
+  alias ls="eza --icons"
+  alias la="eza --icons -a --git -g -h --oneline"
+  alias ll="eza --icons -l --git -h"
+  alias lla="eza --icons -la --git -h"
+fi
 
 ## fzf history search (^r)
 function fzf-select-history() {
