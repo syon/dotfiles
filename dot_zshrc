@@ -54,6 +54,11 @@ function claude() {
     CLAUDE_REMOTE_CONTROL_SESSION_NAME_PREFIX=${root:t} command claude "$@"
 }
 
+## DeepSeek の API キーを、どのシェルでも環境変数 DEEPSEEK_API_KEY にしておく
+## 値は ~/.config/deepseek.env (権限 600、chezmoi の管理外) に置く
+## エージェントや opencode が DeepSeek を呼ぶたびに、op read が Touch ID を求めて止まらないようにするため
+[[ -z ${DEEPSEEK_API_KEY:-} && -r ~/.config/deepseek.env ]] && source ~/.config/deepseek.env
+
 ## claude-ds (モデルを DeepSeek に差し替えて Claude Code を起動する)
 ## キーは次の順に探す。このファイルには書かない
 ##   1. 環境変数 DEEPSEEK_API_KEY
