@@ -19,6 +19,8 @@
       # nixpkgs の mise は aarch64-darwin のバイナリキャッシュに無く、
       # 毎回ソースからのフルビルド（大量の rustc）になるため Homebrew から入れる。
       "mise"
+      # Mac のキャッシュ掃除。dearmac の mise タスク（mole:*）から呼ぶ。
+      "mole"
     ];
 
     casks = [
