@@ -7,6 +7,7 @@
     bat
     fzf
     keifu
+    pkgs-unstable.obscura
     ripgrep
     sheldon
     starship
