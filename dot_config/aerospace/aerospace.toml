@@ -139,8 +139,8 @@ run = 'layout floating'
     alt-w = 'focus --boundaries-action wrap-around-the-workspace dfs-next'
     alt-shift-w = 'focus --boundaries-action wrap-around-the-workspace dfs-prev'
 
-    # 浮かせる/タイルにするの切り替え
-    alt-shift-f = 'layout floating tiling'
+    # 浮かせる/タイルにするの切り替えは service モードの f で行う。
+    # alt-shift-f はエディタのフォーマット(VS Code など)と重なるので割り当てない
 
     alt-shift-semicolon = 'mode service'
 
