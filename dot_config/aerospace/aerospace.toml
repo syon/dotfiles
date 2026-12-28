@@ -42,18 +42,13 @@ gaps.outer.right = 0
 # 上から順に照合し、最初に当たった規則だけが実行される。
 # bundle id は `osascript -e 'id of app "アプリ名"'` で調べる。
 # 起動中のウィンドウの一覧は `aerospace list-windows --all` で見られる。
-# 9 と 10 は決まったアプリを置かず、空けておく。
+# 2、6、9、10 は決まったアプリを置かず、空けておく。
 # ---------------------------------------------------------------------------
 
 # 1: Claude
 [[on-window-detected]]
 if.app-id = 'com.anthropic.claudefordesktop'
 run = ['layout floating', 'move-node-to-workspace 1']
-
-# 2: Arc
-[[on-window-detected]]
-if.app-id = 'company.thebrowser.Browser'
-run = ['layout floating', 'move-node-to-workspace 2']
 
 # 3: Brave
 [[on-window-detected]]
@@ -73,11 +68,6 @@ run = ['layout floating', 'move-node-to-workspace 5']
 [[on-window-detected]]
 if.app-id = 'com.github.GitHubClient'
 run = ['layout floating', 'move-node-to-workspace 5']
-
-# 6: Orca
-[[on-window-detected]]
-if.app-id = 'com.stablyai.orca'
-run = ['layout floating', 'move-node-to-workspace 6']
 
 # 7: Ghostty と Sheprd(bundle id は Herdr UI のときのまま so.pen.herdr-gpui)
 [[on-window-detected]]

@@ -1,9 +1,7 @@
 {
   "trustedcasks": [
-    "manaflow-ai/cmux/cmux",
     "nikitabobko/tap/aerospace",
-    "sheprd-labs/tap/sheprd",
-    "stablyai/orca/orca"
+    "sheprd-labs/tap/sheprd"
   ],
   "trustedtaps": [
     "jacek-kurlit/tap"

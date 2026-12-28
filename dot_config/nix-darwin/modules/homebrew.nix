@@ -6,10 +6,8 @@
     onActivation.cleanup = "none";
 
     taps = [
-      "manaflow-ai/cmux"
       "nikitabobko/tap"
       "sheprd-labs/tap"
-      "stablyai/orca"
     ];
 
     brews = [
@@ -27,7 +25,6 @@
       "1password"
       "1password-cli"
       "nikitabobko/tap/aerospace"
-      "arc"
       "brave-browser"
       "chrome-remote-desktop-host"
       "claude"
@@ -41,12 +38,11 @@
       "google-japanese-ime"
       "hammerspoon"
       "karabiner-elements"
-      "manaflow-ai/cmux/cmux"
       "obsidian"
       "orbstack"
       "popclip"
       "sheprd-labs/tap/sheprd"
-      "stablyai/orca/orca"
+      "sourcegit"
       "the-unarchiver"
       "visual-studio-code"
     ];
