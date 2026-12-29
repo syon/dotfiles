@@ -26,8 +26,8 @@ eval "$(zoxide init zsh)"
 eval "$(direnv hook zsh)"
 eval "$(mise activate zsh)"
 
-## orbstack (PATH fallback if /usr/local/bin links are missing)
-source ~/.orbstack/shell/init.zsh 2>/dev/null || :
+## Testcontainers が Colima の VM の中で使う Docker ソケットのパス。無いと Mac 側のパスをマウントしようとして失敗する
+export TESTCONTAINERS_DOCKER_SOCKET_OVERRIDE=/var/run/docker.sock
 
 ## aliases
 ## Claude Code のシェル (CLAUDECODE=1) では定義しない。eza の出力とオプションが ls と違い、エージェントが読み違えるため

@@ -12,6 +12,12 @@
 
     brews = [
       "awscli"
+      # コンテナの実行環境。docker の CLI とプラグイン、キーチェーンの認証は別の formula に分かれている。
+      "colima"
+      "docker"
+      "docker-buildx"
+      "docker-compose"
+      "docker-credential-helper"
       "flyctl"
       "herdr"
       # nixpkgs の mise は aarch64-darwin のバイナリキャッシュに無く、
@@ -39,7 +45,7 @@
       "hammerspoon"
       "karabiner-elements"
       "obsidian"
-      "orbstack"
+      "podman-desktop" # Colima のコンテナを見る GUI
       "popclip"
       "sheprd-labs/tap/sheprd"
       "sourcegit"
